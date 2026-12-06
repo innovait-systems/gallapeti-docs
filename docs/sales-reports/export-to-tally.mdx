@@ -1,0 +1,113 @@
+---
+title: Export to Tally
+sidebar_position: 2.7
+description: Send your sales, returns and khata payments to Tally in one file, with your own bill numbers, GST split and customers.
+keywords: [tally, import customers, sundry debtors, list of accounts, tallyprime, tally erp, tally import, tally xml, export, accountant, vouchers, ledger, stock item, name in tally, excel, pro]
+---
+
+# Export to Tally
+
+*Pro feature*
+
+**When you'd use this:** your accountant keeps the books in Tally and you don't want to type every
+bill again. Galla Peti makes one file of the month's sales, returns and khata payments. Tally
+imports it with your own bill numbers, the GST split exactly as printed, and your customers.
+
+## Make the file
+
+1. Go to **Reports → Export to Tally**.
+2. Pick the period: **Last month**, **This month**, a quarter, or **Choose month**.
+   The screen shows what goes in the file: bills, void bills, returns and khata payments.
+3. Tap **Export bills file**, and **Masters file (ledgers, customers, items)** the first time.
+   Send them to the computer with Tally: WhatsApp Web, email or Google Drive.
+
+The masters file has the ledgers, customers, items and Galla Peti voucher types the bills need.
+Make it the first time, and again when you have added new customers or items.
+
+**Excel (item-wise)** makes the same export as an Excel sheet, one row per item. Use it for
+TallyPrime 4.0 or later's *Import from Excel*, or for your accountant to check.
+
+## Import it in Tally
+
+1. In TallyPrime, open your company.
+2. Press **Alt+O** (Import) → **Masters** and choose the masters file. Set **Behaviour of import if
+   master already exists** to **Ignore Duplicates**, then import. Ledgers already in your Tally are
+   left exactly as they are.
+3. Press **Alt+O** → **Transactions**, choose the bills file and import. The bills appear in
+   **Day Book** on their dates.
+
+Next month, only the bills file is needed (step 3), unless you added new customers or items.
+
+:::caution
+Import the bills file with **Transactions**, and the masters with **Masters → Ignore Duplicates**.
+Tally's Transactions import overwrites a ledger that already exists with what's in the file, so
+keeping the two apart protects the groups and settings your accountant has set up.
+:::
+
+Importing the same bills again **updates** them in Tally. Nothing is entered twice, so you can
+export a month again after late returns.
+
+## What goes into Tally
+
+| In Galla Peti | In Tally |
+| --- | --- |
+| Bill paid in cash, UPI or card | A sales voucher, paid into Cash / UPI / Card. A bill paid partly in cash and partly by UPI is still one voucher. |
+| Bill on khata, or to a business with a GSTIN | A sales voucher to the customer's ledger, and a receipt for any part paid at the counter |
+| Business buyer in another state | IGST, with the buyer's GSTIN and place of supply |
+| Return (credit note) | A credit note against the bill, with the refund or the khata adjustment |
+| Khata payment | A receipt from the customer |
+| Void bill | The same bill number, marked cancelled, so your bill numbers have no gaps |
+| Revised bill | The new bill; the old one is cancelled |
+
+Galla Peti uses its own voucher types: **Galla Peti Sales**, **Galla Peti Credit Note**,
+**Galla Peti Receipt** and **Galla Peti Payment**. They keep your bill numbers (Tally's own
+Sales type would number them 1, 2, 3).
+
+## Set up once
+
+On the **Export to Tally** screen, under **Your Tally**:
+
+- **Company name in Tally**: exactly as in Tally. Leave it empty to import into whichever company
+  is open.
+- **Item-wise**: on, each item goes to its stock item with quantity. Off, sales go to the sales
+  ledger as totals. Choose off if you don't keep stock in Tally.
+- **Sales ledger for each GST rate**: e.g. *Sales (Galla Peti) @ 5%*, *@ 12%*.
+- **Ledger names**: use the names your accountant already uses for sales, CGST, SGST, IGST, round
+  off, cash, UPI and card.
+
+**Items with a different name in Tally:** open the item in Galla Peti and fill **Name in Tally**.
+The export uses that name, so the sale goes to the right stock item.
+
+## Import customers from Tally
+
+Already have your customers in Tally? Bring them into Galla Peti once, with their phone, GSTIN,
+address and what they owe.
+
+1. In TallyPrime, open your company and go to **Display More Reports → List of Accounts**.
+2. Press **Alt+E** (Export), choose **Format: XML (Data Interchange)** and export.
+3. Send the file to your phone (WhatsApp, email or Google Drive).
+4. In Galla Peti: **Khata → Import customers from Tally** (or the button on **Export to Tally**),
+   tap **Choose Tally file** and check the list.
+5. Tap **Import**.
+
+- Only ledgers under **Sundry Debtors** (and groups inside it) come in — not sales, banks or
+  suppliers.
+- What a new customer owes in Tally goes on their khata as **From Tally**. If the file has only
+  opening balances, check them against Tally's outstandings after importing.
+- Customers already in Galla Peti (same phone, or same name) are not added twice: only a missing
+  phone, GSTIN or address is filled in, and their khata is not changed.
+- An advance (credit balance) is not imported — enter it as a payment if needed.
+- Import on the main phone; the customers reach counter phones at the next sync.
+
+## Good to know
+
+- Customers with the same name get the last digits of their phone added (e.g. *Ravi (4321)*), so
+  their khata doesn't mix in Tally.
+- Check the first import with your accountant, especially if your Tally already has ledgers with the
+  same names.
+- Opening khata balances are not exported. Enter them in Tally once.
+
+## Related
+
+- [More reports and GST](more-reports.mdx)
+- [Galla Peti Growth and Pro](../settings/galla-peti-pro.mdx)
