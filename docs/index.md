@@ -26,5 +26,9 @@ New to Galla Peti? Start with **[Set up your shop](getting-started/set-up-shop.m
 **[Make a bill](billing/new-sale.mdx)**.
 :::
 
+**In the app:** open **Settings → Help & guides** for these guides, a short video and quick fixes that
+work without internet. Screens such as Printer, Phones and Stock report also have a **?** at the top
+that opens the right guide. (From version 1.9.2.)
+
 Need help? Email **[gallapeti@innovait-systems.com](mailto:gallapeti@innovait-systems.com)** or use
-**Settings → Help → Send feedback** in the app.
+**Settings → Help & guides → Write to us** in the app.
