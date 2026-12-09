@@ -30,5 +30,5 @@ New to Galla Peti? Start with **[Set up your shop](getting-started/set-up-shop.m
 work without internet. Screens such as Printer, Phones and Stock report also have a **?** at the top
 that opens the right guide. (From version 1.9.2.)
 
-Need help? Email **[gallapeti@innovait-systems.com](mailto:gallapeti@innovait-systems.com)** or use
-**Settings → Help & guides → Write to us** in the app.
+Need help? WhatsApp **[+91 91763 02970](https://wa.me/919176302970)**, email **[gallapeti@innovait-systems.com](mailto:gallapeti@innovait-systems.com)**, or use
+**Settings → Help & guides → WhatsApp us / Write to us** in the app.
