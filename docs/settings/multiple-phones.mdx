@@ -2,7 +2,7 @@
 title: Bill on more than one phone
 sidebar_position: 3
 description: Link up to 2 counter phones (Pro) or 9 (Pro Plus) to the owner's main phone. Each counter bills on its own, and all sales, returns and closings come together on the main phone — no internet needed.
-keywords: [multiple phones, two counters, 10 phones, 20 phones, counter pack, extra counters, pro plus, exhibition, counter phone, main phone, sync, combine sales, bill prefix, nearby, send by file, shared printer]
+keywords: [multiple phones, change prefix, change bill series, two counters, 10 phones, 20 phones, counter pack, extra counters, pro plus, exhibition, counter phone, main phone, sync, combine sales, bill prefix, nearby, send by file, shared printer]
 ---
 
 import Screenshot from '@site/src/components/Screenshot';
@@ -30,6 +30,12 @@ When one phone isn't enough — a second counter, or the Diwali rush — link up
 
 1. Open **Settings → Phones → Add a counter phone**.
 2. Check the name (*Counter 2*) and bill number prefix (*A2*), and tap **Add and show QR**.
+
+:::tip[Plan the bill series]
+Give each phone its own series, for example **A1** on the main phone and **A2**, **A3**… on the
+counters. You can change a counter's prefix later — see [Change a counter's bill
+prefix](#change-a-counters-bill-prefix).
+:::
 
 **On the counter phone:**
 
@@ -148,6 +154,21 @@ Need more phones for a big exhibition? Add a counter pack on the main phone:
 
 **At an exhibition with no Wi-Fi**, the phones still find each other phone to phone. A small travel
 Wi-Fi router (no SIM or internet needed) makes it faster and more reliable with many counters.
+
+## Change a counter's bill prefix
+
+*From version 1.9.6*
+
+**Main phone → Settings → Phones →** the counter **→ Change bill prefix.** Type the new prefix (for
+example *A5*) and tap **Save**.
+
+- The counter switches **at its next sync**: its next bill is `A5/26-27/0001`, and its returns
+  `CA5/26-27/0001`. The counter shows *Bill numbers on this phone now start with A5*.
+- Bills it already made **keep their old numbers**, in reports and GST. Bills it makes before that
+  sync still use the old prefix — that's fine, they arrive as usual.
+- A prefix that's already on bills — another phone's, an old one, or a removed phone's — can't be
+  used again, so bill numbers never repeat.
+- The main phone's own prefix is in **Settings → Shop details**.
 
 ## Remove a counter
 

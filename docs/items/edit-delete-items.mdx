@@ -2,7 +2,7 @@
 title: Edit or delete items
 sidebar_position: 4
 description: Change an item, mark favourites, delete one item or all items.
-keywords: [edit item, delete item, delete all, favourite, stock]
+keywords: [edit item, delete item, delete all, favourite, stock, update stock, add stock, new stock, delivery]
 ---
 
 # Edit or delete items
@@ -11,6 +11,31 @@ keywords: [edit item, delete item, delete all, favourite, stock]
 
 Open **Items**, tap the item, change what you need and tap **Save**. New bills use the new price;
 past bills keep the price they were made with.
+
+## Update stock
+
+### Add stock when a delivery comes in
+
+*From version 1.9.6*
+
+1. Open **Items → Add stock**.
+2. Tap **Scan** and point the camera at each packet's barcode. Scanning the same item again adds
+   one more. No barcode? Search by name or item no. and tap the item.
+3. Check **how many arrived** next to each item and change it if needed. The line under the name
+   shows the stock before and after, e.g. *4 → 24 pcs*.
+4. Tap **Add to stock**.
+
+Every item's stock goes up in one step. An item that didn't track stock starts tracking with the
+amount you added. A barcode that isn't in Galla Peti yet offers **Add item**, with the barcode
+filled in. **Add stock** is also on the **Low stock** screen.
+
+### Set the exact count
+
+To correct a count (after a stock check, or breakage): open the item from **Items**, change **In
+stock** under **Track stock**, and tap **Save**.
+
+On [linked phones](../settings/multiple-phones.mdx), add stock on the main phone; the counters get
+it at the next sync.
 
 ## Favourites
 
@@ -30,8 +55,7 @@ edit the item, under **Track stock**.
 - **When a bill takes an item low**, Galla Peti tells you straight away: *Sugar is running low: 3 kg
   left*.
 - **Items running low** at the top of the Items list, and the **Low stock** tile on Home, open the
-  list of everything to reorder, emptiest first. Tap an item to update its stock when the new
-  stock comes in.
+  list of everything to reorder, emptiest first. When the delivery comes, tap **Add stock**.
 - **Send order list** shares the list — each item with what's left — on WhatsApp or any app, ready
   to send your supplier.
 
