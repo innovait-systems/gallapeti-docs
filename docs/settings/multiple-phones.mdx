@@ -17,7 +17,7 @@ When one phone isn't enough — a second counter, or the Diwali rush — link up
 - Each counter **bills on its own phone**, with its own bill numbers (`A2/26-27/0001`).
 - Its bills, returns and day closings **come together on the main phone**: Bills, Reports and GST
   show the whole shop.
-- Items, prices, stock, staff PINs, shop details and the bill language are kept on the main phone
+- Items, prices, stock, staff PINs, shop details, the bill language and what bills show are kept on the main phone
   and **sent to the counters**.
 - The phones talk to each other **inside the shop** — over the shop's Wi-Fi when both are on it,
   otherwise straight phone to phone. **No internet is needed** and nothing goes to a server.
@@ -43,8 +43,9 @@ prefix](#change-a-counters-bill-prefix).
 2. On the first screen tap **Join a main phone (extra counter)**. (Already set up? **Settings →
    Phones → Join a main phone** — only on a phone with no bills yet.)
 3. Scan the QR code on the main phone. Allow **Nearby devices** and **Location** when asked.
+   On Android 12 and older, keep **Use precise location** on; on newer phones approximate is enough.
    (Google's Nearby service needs location to find the other phone. Galla Peti never saves or sends
-   your location; "Approximate" is enough.)
+   your location.)
 
 Keep both phones close, with Galla Peti open on the main phone. The shop, items and staff come
 across in a few seconds, and the counter is ready to bill.
@@ -69,11 +70,20 @@ many bills are waiting.
 Bills are never lost if a sync fails — they wait on the counter and go next time. A bill is
 counted once on the main phone however many times it's sent.
 
-### "Needs Location" or a MISSING_PERMISSION error
+### "Phones are not syncing"
 
-Allow both permissions on **both phones**: phone **Settings → Apps → Galla Peti → Permissions**, set
-**Location** to *Allow only while using the app* and **Nearby devices** to *Allow*. Turn on
-**Location** and **Bluetooth** in the quick settings, then tap **Try again**. (Phones on Galla Peti
+From version 1.9.8, Home and **Settings → Phones** tell you when something on this phone stops it
+syncing. Tap **Allow** and say yes to what Android asks. On the main phone, **Settings → Phones**
+shows **Ready. Counters can find this phone** when all is well.
+
+If it still doesn't sync, check this on **both phones**:
+
+1. Phone **Settings → Apps → Galla Peti → Permissions → Location**: choose *Allow only while using
+   the app*, and turn **Use precise location** on. Android 12 and older need precise location; with
+   only approximate, the phones never find each other.
+2. In the same place, set **Nearby devices** to *Allow* (Android 12 and newer).
+3. Turn on **Location** and **Bluetooth** in the quick settings.
+4. Open Galla Peti on both phones, and tap **Sync now** on the counter. (Phones on Galla Peti
 1.5 or older show this as `8034: MISSING_PERMISSION_ACCESS_COARSE_LOCATION`; update the app.)
 
 ### Can't connect? Send by file
