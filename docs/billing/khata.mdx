@@ -1,8 +1,8 @@
 ---
 title: Khata (customer credit)
 sidebar_position: 3.5
-description: Give regular customers credit (udhaar), take part payments, record old khata amounts, receive payments, and send reminders and statements on WhatsApp.
-keywords: [khata, udhaar, ageing, overdue, old dues, credit, customer credit, baaki, due, pending payment, part payment, reminder, statement, ledger, credit limit]
+description: Give regular customers credit (udhaar), take part payments, add credit without a bill, receive payments, and send reminders and statements on WhatsApp.
+keywords: [khata, udhaar, give credit, add amount, old khata, ageing, overdue, old dues, credit, customer credit, baaki, due, pending payment, part payment, reminder, statement, ledger, credit limit]
 ---
 
 import Screenshot from '@site/src/components/Screenshot';
@@ -49,6 +49,17 @@ each one.
 
 <Screenshot src="billing/khata-customer.webp" alt="A customer's khata: owes ₹300 with a ₹1,000 limit, Call, Remind and Statement buttons, and the history with the balance after each entry." />
 
+## Give credit without a bill
+
+For something you don't want to bill, such as loose sugar or money lent:
+
+1. Open the customer and tap **Give credit**.
+2. Enter the amount, and a note like *Sugar 2 kg*. The note shows in the history and on the statement.
+3. Tap **Add ₹… to khata**. If it takes the customer past their limit, Galla Peti warns you first.
+
+This is **not a bill**: it isn't counted in sales, GST or stock. To count it as a sale, tap
+[**Quick item** on New Sale](new-sale.mdx), enter the price, and put that bill on khata.
+
 ## Receive a payment
 
 1. Open the customer and tap **Receive payment**.
@@ -75,11 +86,13 @@ contacts.
 ## Old khata from your notebook
 
 When you add a customer, enter what they **already owe** from your paper khata. For a customer you
-already have, open them and tap **Add old khata amount**.
+already have, open them and tap **Give credit**. Use the note for the page, e.g. *Old book, page 12*.
+
+Before version 1.9.9 this button was called **Add old khata amount**, at the bottom of the page.
 
 ## A mistake?
 
-Payments and old amounts are never edited or deleted. Tap the entry, say why (for example
+Payments and credit given are never edited or deleted. Tap the entry, say why (for example
 "entered twice") and tap **Reverse this entry**. It stays in the history, crossed out, and the
 balance corrects itself. To undo a bill, [cancel (void) it](void-bill.mdx).
 
@@ -99,7 +112,7 @@ Both use your [bill language](../settings/bill-language.mdx).
 ## Ageing: who has owed you longest (Growth)
 
 In **Khata**, tap **Ageing: who has owed you longest**. Every due is split into **up to 30 days**,
-**31–60 days**, **61–90 days** and **over 90 days**, counting from the bill (or old khata amount)
+**31–60 days**, **61–90 days** and **over 90 days**, counting from the bill (or credit given)
 it came from. Payments clear the oldest dues first.
 
 - The four boxes show how much is in each group and how many customers. Tap a box to see only
