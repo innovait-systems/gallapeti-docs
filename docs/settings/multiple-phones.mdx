@@ -86,6 +86,15 @@ If it still doesn't sync, check this on **both phones**:
 4. Open Galla Peti on both phones, and tap **Sync now** on the counter. (Phones on Galla Peti
 1.5 or older show this as `8034: MISSING_PERMISSION_ACCESS_COARSE_LOCATION`; update the app.)
 
+**No Wi-Fi in the hall?** Bluetooth must be on, on both phones.
+
+- From version 1.9.10, Galla Peti says *Bluetooth is off* and shows a **Turn on Bluetooth** button.
+  Once it's on, the phones can sync again by themselves.
+- On older versions the main phone can say *Ready* even when Bluetooth is off. Turn on Bluetooth,
+  then close Galla Peti on the main phone and open it again.
+- Counters reach the main phone only while Galla Peti is open on it with the screen on. From 1.9.10
+  the screen stays on while you're on **Settings → Phones**.
+
 ### Can't connect? Send by file
 
 If the counter can't find the main phone (different floors, permission turned off), use a file:
@@ -123,7 +132,8 @@ The files are locked with your shop's key: no other phone can open or change the
 
 - **Stock** is counted on the main phone. Counter sales reduce it at each sync.
 - **Day closing** is per cash drawer: each phone closes its own. The main phone's **Past closings**
-  shows the counters' closings with their name.
+  shows the counters' closings with their name. [Sales summary](../sales-reports/sales-summary.mdx)
+  shows cash, UPI and card for all phones together.
 - **Returns** on a counter are numbered in their own series (`CA2/26-27/0001`), so numbers never
   clash.
 - **Token numbers** restart from 1 each day on each phone.
@@ -162,7 +172,8 @@ Need more phones for a big exhibition? Add a counter pack on the main phone:
   pack again or remove a counter.
 - Packs work only with Pro Plus on the main phone. The app always shows Google Play's current prices.
 
-**At an exhibition with no Wi-Fi**, the phones still find each other phone to phone. A small travel
+**At an exhibition with no Wi-Fi**, the phones sync over Bluetooth. Keep **Bluetooth on** on every
+phone, and keep **Settings → Phones** open on the main phone. A small travel
 Wi-Fi router (no SIM or internet needed) makes it faster and more reliable with many counters.
 
 ## Change a counter's bill prefix
