@@ -2,7 +2,7 @@
 title: Make a bill
 sidebar_position: 1
 description: Add items to a bill by tapping, searching or scanning barcodes.
-keywords: [barcode scanner, fast entry, hid scanner, quick item, one-off item, new sale, bill, invoice, barcode, quantity, loose items, list view, grid, remove item, clear bill]
+keywords: [fast checkout, rush hour, one tap cash, stock on new sale, stock left, barcode scanner, fast entry, hid scanner, quick item, one-off item, new sale, bill, invoice, barcode, quantity, loose items, list view, grid, remove item, clear bill]
 ---
 
 import Screenshot from '@site/src/components/Screenshot';
@@ -52,13 +52,37 @@ import Screenshot from '@site/src/components/Screenshot';
 
 4. When everything is added, tap **Charge ₹…** at the bottom to take payment — see
    [Take payment](take-payment.mdx). To check the bill first or give a discount, tap **Review bill**
-   — see [Review the bill](review-bill.mdx).
+   — see [Review the bill](review-bill.mdx). With **Fast checkout** on, the bar shows **Cash ₹…**
+   and **UPI** instead — see [Fast checkout](#fast-checkout) below.
+
+## Fast checkout
+
+*Growth feature, from version 1.9.12.* For rush hours, exhibitions and busy counters: scan or tap
+the items, then **one tap** on **Cash ₹…** or **UPI** finishes the bill, and the screen is ready for
+the next customer. No payment screen, no bill-done screen.
+
+- **Turn it on:** tap the **⚡** icon at the top of New Sale, or **Settings → Counter → Fast checkout**.
+  Each phone turns it on for itself, so counter phones can use it while the main phone bills normally.
+- **Cash** saves the bill as paid in cash (the exact amount). **UPI** shows your UPI QR with the
+  amount filled in; tap **Paid ₹…** once the money comes in. If your shop has no UPI ID, it saves
+  the bill as UPI straight away.
+- After each bill a message shows **Paid — bill number · Cash** with **Undo**. Tap **Undo** within a few
+  seconds if it was a mistake: the bill is cancelled and the items go back into the bill.
+- The bill prints by itself if you have a receipt printer connected.
+- Need a customer's name, khata, a discount or split payment? Tap **Review bill** for the normal
+  steps — nothing is lost.
+- Revising a bill, or turning a quote into a bill, always uses the normal steps.
+
+On a busy day, if a phone makes many bills quickly, Galla Peti offers to turn Fast checkout on.
 
 ## Tips
 
 - **Grid or list:** tap the list icon next to **New bill** to see items as a list — handy when you
   have many items or long names. Tap the grid icon to go back. Your phone remembers the choice.
 - **Start over:** tap **Clear** next to **New bill** to empty the bill. Tap **Undo** if you didn't mean to.
+- **Stock on each item** *(from version 1.9.12)*: if you keep stock, each item shows what's left,
+  for example **Stock 68**, or **Only 5 left** in red when it's at its low-stock level, or **Out of stock**.
+  The number already takes away what's in the current bill.
 - Items show their price after discount, with the MRP crossed out when there's an offer
   (for example ~~₹1,800~~ **80% off ₹360**).
 - An item that isn't in your list? Search for it and tap **Add "…" as new item** to save it, or sell it
