@@ -81,19 +81,30 @@ The export uses that name, so the sale goes to the right stock item.
 ## Import customers from Tally
 
 Already have your customers in Tally? Bring them into Galla Peti once, with their phone, GSTIN,
-address and what they owe.
+address and, if you want, what they owe.
 
-1. In TallyPrime, open your company and go to **Display More Reports → List of Accounts**.
-2. Press **Alt+E** (Export), choose **Format: XML (Data Interchange)** and export.
-3. Send the file to your phone (WhatsApp, email or Google Drive).
-4. In Galla Peti: **Khata → Import customers from Tally** (or the button on **Export to Tally**),
+1. In TallyPrime, open your company.
+2. Press **Alt+G** (Go To), type **List of Accounts** and open it.
+3. Press **Alt+E** (Export). Press **C** (Configure) and set **Type of Master: All Masters** and
+   **File Format: XML (Data Interchange)**.
+4. Press **E** to export.
+5. Send the file to your phone (WhatsApp, email or Google Drive).
+6. In Galla Peti: **Khata → Import customers from Tally** (or the button on **Export to Tally**),
    tap **Choose Tally file** and check the list.
-5. Tap **Import**.
+7. Choose **Bring in what they owe** (on or off), then tap **Import**.
+
+:::caution Not Outstandings
+Export **List of Accounts**, not **Outstandings → Group → Sundry Debtors**. Outstandings has only
+balances, not addresses.
+:::
 
 - Only ledgers under **Sundry Debtors** (and groups inside it) come in — not sales, banks or
   suppliers.
-- What a new customer owes in Tally goes on their khata as **From Tally**. If the file has only
-  opening balances, check them against Tally's outstandings after importing.
+- **Bring in what they owe** on: what a new customer owes in Tally goes on their khata as **From
+  Tally**. If the file has only opening balances, check them against Tally's outstandings after
+  importing.
+- **Bring in what they owe** off: only name, phone, GSTIN and address come in, and their khata
+  starts at ₹0 — handy when you only want addresses for courier labels. *From version 1.9.14.*
 - Customers already in Galla Peti (same phone, or same name) are not added twice: only a missing
   phone, GSTIN or address is filled in, and their khata is not changed.
 - An advance (credit balance) is not imported — enter it as a payment if needed.
