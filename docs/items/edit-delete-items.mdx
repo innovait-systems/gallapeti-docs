@@ -61,6 +61,30 @@ edit the item, under **Track stock**.
 - **Send order list** shares the list — each item with what's left — on WhatsApp or any app, ready
   to send your supplier.
 
+### Don't sell items that are out of stock
+
+*Part of [Galla Peti Growth](../settings/galla-peti-pro.mdx). From version 1.9.15.*
+
+Turn on **Settings → Don't sell items that are out of stock** on the main phone; counter phones
+follow it. Then an item with **Track stock** on can't go on a bill past its stock:
+
+- Its tile on New Sale is dimmed when none is left. Tapping, scanning or typing it says
+  *Soap is out of stock*, and a bigger quantity than is left says *Only 2 of Soap left*.
+- Taking items off a bill always works, and so does a quote. Items without Track stock, and quick
+  items, are never checked.
+- **Count wrong but the item is there?** Whoever may add and edit items (everyone, if staff PINs
+  are off) gets a way out on the message: **Add stock** on the main phone, or **Sell anyway** on a
+  counter phone, for that bill only.
+
+:::caution Busy counters
+All counters sell from the same shop stock, which the main phone keeps. Each counter phone sees a
+copy of it. A counter sends each bill to the main phone within seconds and gets the new stock back;
+the other counters see it at their next sync, usually within a few minutes. So for an item's last
+piece, two counters that haven't synced yet can both sell it, and its stock shows −1. Keep the
+counters near the main phone with Bluetooth on, and sync a counter that shows *bills waiting to
+sync* before selling the last few pieces.
+:::
+
 ## Delete one item
 
 Open the item and tap **Delete item**.
